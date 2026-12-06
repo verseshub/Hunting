@@ -1,5 +1,5 @@
-const CACHE = 'game-ohota-v3-20261206';
-const APP = ['./', './index.html', './assets/v-mire-zhivotnyh.mp3'];
+const CACHE = 'game-ohota-v5-20261206';
+const APP = ['./', './index.html'];
 const OPTIONAL = ['./manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png', './assets/apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
