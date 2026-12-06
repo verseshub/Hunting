@@ -1,5 +1,5 @@
-const CACHE='game-ohota-v6-20261206';
-const REQUIRED=['./index.html','./','./manifest.webmanifest','./assets/icon-192.png','./assets/icon-512.png','./assets/apple-touch-icon.png'];
+const CACHE='game-ohota-v7-20261206';
+const REQUIRED=['./index.html','./','./manifest.webmanifest','./assets/icon-192.png','./assets/icon-512.png','./assets/apple-touch-icon.png','./assets/favicon-32.png','./assets/favicon-16.png'];
 self.addEventListener('install', event => event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
  // Always cache the real document first. Optional assets cannot block installation.
